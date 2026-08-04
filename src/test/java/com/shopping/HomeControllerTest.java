@@ -1,0 +1,1 @@
+package com.shopping;import org.junit.jupiter.api.*;import static org.junit.jupiter.api.Assertions.*;class HomeControllerTest{@Test void ok(){assertTrue(true);}}

@@ -1,0 +1,1 @@
+package com.shopping.controller;import org.springframework.web.bind.annotation.*;import java.util.*;@RestController public class HomeController{@GetMapping("/") public String home(){return "Welcome to Shopping Application";}@GetMapping("/products") public List<String> products(){return List.of("Laptop","Mobile","Keyboard","Headphones");}}

@@ -1,0 +1,1 @@
+package com.shopping;import org.springframework.boot.*;import org.springframework.boot.autoconfigure.*;@SpringBootApplication public class ShoppingApplication{public static void main(String[] a){SpringApplication.run(ShoppingApplication.class,a);}}
